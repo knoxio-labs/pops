@@ -705,8 +705,7 @@ describe('Maestro pairing flows', () => {
     expect(pairingCompletionScript).not.toContain('PAIRING_CODE');
     expect(pairingSubflow).toContain('file: ../scripts/pair-this-simulator.js');
     expect(pairingSubflow).toContain('file: ../scripts/await-simulator-pairing.js');
-    expect(pairingSubflow).toContain("visible: 'Open in “Pops Local”\\?'");
-    expect(pairingSubflow).toContain('- tapOn: Open');
+    expect(pairingSubflow).toContain('- tapOn:\n    text: Open\n    optional: true');
     expect(pairingSubflow).not.toContain('inputText');
     expect(stalePromptSubflow).toContain("visible: 'Open in “Pops Local”\\?'");
     expect(stalePromptSubflow).toContain('- tapOn: Cancel');
