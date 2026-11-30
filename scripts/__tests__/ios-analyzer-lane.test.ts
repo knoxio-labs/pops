@@ -201,7 +201,7 @@ describe('the iOS analyzer lane', () => {
     const analyze = steps.find(
       (step) => step.name === 'SwiftLint analyzer rules (reuse the test compile)'
     );
-    expect(analyze?.['timeout-minutes']).toBe(120);
+    expect(analyze?.['timeout-minutes']).toBe(130);
     const analyzerJob = Object.values(workflow.jobs).find(
       (job) => isMapping(job) && Array.isArray(job.steps) && job.steps.includes(analyze)
     );
