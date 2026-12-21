@@ -38,7 +38,7 @@
     "date-fns": "^4.4.0",
     "i18next": "^26.4.2",
     "lucide-react": "^1.45.0",
-    "papaparse": "^5.7.0",
+    "papaparse": "^5.7.1",
     "pdfjs-dist": "^6.3.289",
     "react": "^19.3.0",
     "react-dom": "^19.3.0",
