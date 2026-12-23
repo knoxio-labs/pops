@@ -54,7 +54,7 @@
     "better-sqlite3": "^13.0.3",
     "bullmq": "^6.3.4",
     "chokidar": "^5.0.0",
-    "cron-parser": "^5.10.1",
+    "cron-parser": "^5.10.2",
     "drizzle-orm": "^0.45.2",
     "drizzle-zod": "^0.8.3",
     "express": "^5.1.0",
